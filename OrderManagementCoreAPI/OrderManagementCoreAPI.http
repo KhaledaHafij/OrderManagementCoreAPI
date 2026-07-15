@@ -1,0 +1,6 @@
+@OrderManagementCoreAPI_HostAddress = http://localhost:5145
+
+GET {{OrderManagementCoreAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
